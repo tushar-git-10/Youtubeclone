@@ -1,0 +1,45 @@
+.tagsBarContainer {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 12px 24px;
+  background-color: var(--bg-color);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  transition: background-color 0.2s ease;
+  scrollbar-width: none; /* Hide scrollbar for Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari, and Opera */
+.tagsBarContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.tag {
+  background-color: var(--tag-bg);
+  color: var(--text-primary);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  flex-shrink: 0;
+}
+
+.tag:hover {
+  background-color: var(--tag-hover-bg);
+}
+
+.active {
+  background-color: var(--tag-active-bg);
+  color: var(--tag-active-text);
+}
+
+.active:hover {
+  background-color: var(--tag-active-bg);
+  color: var(--tag-active-text);
+}
